@@ -1,0 +1,24 @@
+{
+  "name": "avenue",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nataliyabuhalo/Avenue.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nataliyabuhalo/Avenue/issues"
+  },
+  "homepage": "https://github.com/nataliyabuhalo/Avenue#readme",
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}
